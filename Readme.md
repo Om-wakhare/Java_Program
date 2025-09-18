@@ -30,7 +30,7 @@ Copy code
 
 1. **Clone the repository:**
 ```bash
-git clone https://github.com/yourusername/Java-Practice.git
+git clone https://github.com/Om-wakhare/Java_Program.git
 Navigate to the desired folder:
 
 bash
